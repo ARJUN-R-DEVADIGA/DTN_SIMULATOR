@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DTN Simulator (Python Backend)</title>
+  <style>
+    body { font-family: Arial; background: #0b0c10; color: #66fcf1; text-align: center; }
+    input[type=range] { width: 200px; }
+    button { padding: 10px 20px; margin: 10px; background: #45a29e; border: none; color: #0b0c10; font-weight: bold; border-radius: 6px; }
+    #output { margin-top: 20px; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>Python DTN Simulation</h1>
+
+  <label>Nodes: <span id="nodeCountLabel">50</span></label><br>
+  <input type="range" id="nodeCount" min="10" max="200" value="50"><br>
+
+  <label>Speed: <span id="speedLabel">2</span></label><br>
+  <input type="range" id="speed" min="1" max="10" value="2"><br>
+
+  <label>Range: <span id="rangeLabel">40</span></label><br>
+  <input type="range" id="range" min="10" max="100" value="40"><br>
+
+  <button id="runSim">Run Simulation</button>
+  <div id="output"></div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
